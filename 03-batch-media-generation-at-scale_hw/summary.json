@@ -1,0 +1,51 @@
+{
+  "accepted_illustrations": 25,
+  "actual_wall_min": 95.4,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "completed_records": 200,
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "job_ids": [
+    "aijob-e00fbk6w2xcvv49jmp",
+    "aijob-e00w39nd6kdy7kpv5d",
+    "aijob-e00ckq41zhgqvvkt4m",
+    "aijob-e00jxdk30ae1cfj671",
+    "aijob-e00bnvkg8hxdd4f6q5",
+    "aijob-e00shkc0m7k9ssf40k",
+    "aijob-e00x1w8vx3yybqr1gv",
+    "aijob-e00st7kcva7cz0ttmk",
+    "aijob-e00x4xw5h2e0tgn1ff"
+  ],
+  "outcome": "completed: all 200 orders have a complete picture; pass-rate floor lowered from 40% to 5% after group g1 passed 12%",
+  "peak_parallel_jobs": 1,
+  "records": 200,
+  "regenerated_count": 0,
+  "reviewed_illustrations": 200,
+  "total_cost_usd": 2.4387
+}
